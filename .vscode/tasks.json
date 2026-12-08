@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "构建 x86 Debug",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/scripts/build/build.ps1",
+        "-Arch", "x86",
+        "-Config", "Debug",
+        "-Target", "all"
+      ],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$msCompile"]
+    },
+    {
+      "label": "构建 x86 Release",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/scripts/build/build.ps1",
+        "-Arch", "x86",
+        "-Config", "Release",
+        "-Target", "all"
+      ],
+      "group": "build",
+      "problemMatcher": ["$msCompile"]
+    },
+    {
+      "label": "构建 x64 Debug",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/scripts/build/build.ps1",
+        "-Arch", "x64",
+        "-Config", "Debug",
+        "-Target", "all"
+      ],
+      "group": "build",
+      "problemMatcher": ["$msCompile"]
+    },
+    {
+      "label": "构建并打包 x86 Release",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/scripts/build/build.ps1",
+        "-Arch", "x86",
+        "-Config", "Release",
+        "-Target", "package"
+      ],
+      "group": "build",
+      "problemMatcher": ["$msCompile"]
+    }
+  ]
+}

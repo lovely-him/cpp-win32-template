@@ -1,0 +1,6 @@
+{
+  "files.encoding": "utf8",
+  "cmake.useCMakePresets": "always",
+  "cmake.configureOnOpen": false,
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/compile_commands.json"
+}

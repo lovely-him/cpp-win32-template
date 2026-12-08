@@ -1,0 +1,9 @@
+resource/
+.github/prompts/
+.github/skills/
+
+/build/
+/dist/
+CMakeUserPresets.json
+compile_commands.json
+scripts/build/.env
